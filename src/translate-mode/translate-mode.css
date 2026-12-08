@@ -1,0 +1,91 @@
+/*
+ * Translate mode (opt-in, `?coroid-translate=1`).
+ *
+ * Imported only by the lazily loaded translate-mode module, so ordinary
+ * visitors never receive these rules. Everything is built from the site's own
+ * design tokens, and layout uses logical properties throughout so the Arabic
+ * (ar-SA) interface keeps working when the app is picked in RTL.
+ */
+
+/* Picking affordance: translated text a contributor can pick is underlined
+   with the brand colour instead of adding any new control or language UI. */
+.coroid-translate-mode .brand .muted,
+.coroid-translate-mode .nav-item,
+.coroid-translate-mode .tagline,
+.coroid-translate-mode .topbar h1,
+.coroid-translate-mode .card h2,
+.coroid-translate-mode .card-header p,
+.coroid-translate-mode .pill,
+.coroid-translate-mode .button,
+.coroid-translate-mode .add-shift,
+.coroid-translate-mode .status,
+.coroid-translate-mode .shift-role,
+.coroid-translate-mode .shift-person,
+.coroid-translate-mode .list-row .small,
+.coroid-translate-mode .note,
+.coroid-translate-mode .footer {
+  text-decoration: underline dashed color-mix(in srgb, var(--brand) 45%, transparent);
+  text-underline-offset: 0.22em;
+}
+
+/* The package sets a crosshair cursor on the document; site rules that set
+   `cursor: pointer` would otherwise win on controls that can also be picked. */
+.coroid-translate-mode :is(button, a, select, label, [data-i18n-key]) {
+  cursor: crosshair;
+}
+
+/* The site's own language control stays usable while picking. */
+.coroid-translate-mode :is(.language-switcher, .language-switcher *) {
+  cursor: pointer;
+}
+
+/* Highlight of the text under the pointer, positioned from measured viewport
+   coordinates, so this overlay is an explicit left-to-right coordinate space
+   while the surrounding layout stays logical and direction-aware. */
+.translate-mode-highlight {
+  position: fixed;
+  direction: ltr;
+  inset-block-start: var(--coroid-pick-y);
+  inset-inline-start: var(--coroid-pick-x);
+  inline-size: var(--coroid-pick-width);
+  block-size: var(--coroid-pick-height);
+  border: 2px solid var(--brand);
+  border-radius: calc(var(--radius) / 2);
+  background: color-mix(in srgb, var(--brand-soft) 45%, transparent);
+  pointer-events: none;
+  z-index: 2147483000;
+}
+
+/* Quiet mode marker in the corner: no text, so it needs no translation. */
+.translate-mode-indicator {
+  position: fixed;
+  inset-block-start: 0.9rem;
+  inset-inline-end: 0.9rem;
+  inline-size: 0.8rem;
+  block-size: 0.8rem;
+  border-radius: 50%;
+  background: var(--brand);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--brand-soft) 75%, transparent);
+  pointer-events: none;
+  z-index: 2147483000;
+  animation: translate-mode-pulse 2.4s ease-in-out infinite;
+}
+
+/* Pick without a catalogue entry: a warning ring instead of a message. */
+.coroid-translate-mode-miss {
+  outline: 2px solid var(--warn);
+  outline-offset: 2px;
+  border-radius: calc(var(--radius) / 2);
+}
+
+@keyframes translate-mode-pulse {
+  50% {
+    opacity: 0.45;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .translate-mode-indicator {
+    animation: none;
+  }
+}
