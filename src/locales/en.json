@@ -66,5 +66,8 @@
     "clockedIn": "{{name}} clocked in at {{time}}",
     "claimed": "{{name}} took the open {{role}} shift on {{day}}",
     "published": "{{name}} published next week's schedule"
+  },
+  "breaks": {
+    "title": "Today's breaks"
   }
 }
