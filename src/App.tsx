@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Activity } from './components/Activity';
+import { BreakPlanner } from './components/BreakPlanner';
 import { LabourCost } from './components/LabourCost';
 import { LanguageSwitcher } from './components/LanguageSwitcher';
 import { OpenShifts } from './components/OpenShifts';
@@ -60,6 +61,7 @@ export function App() {
           </div>
           <div className="secondary">
             <OpenShifts />
+            <BreakPlanner />
             <LabourCost />
             <Activity />
           </div>
