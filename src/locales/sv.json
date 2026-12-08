@@ -1,0 +1,53 @@
+{
+  "app": {
+    "tagline": "Schemaläggning för restauranger, kaféer och butiker",
+    "venue": "Café Linnéa · Södermalm",
+    "greeting": "God morgon, {{name}}",
+    "language": "Språk"
+  },
+  "nav": {
+    "schedule": "Schema",
+    "team": "Personal",
+    "timeOff": "Ledighet"
+  },
+  "schedule": {
+    "title": "Veckans schema",
+    "week": "Vecka {{week}}",
+    "previousWeek": "Föregående vecka",
+    "nextWeek": "Nästa vecka",
+    "publish": "Publicera schemat",
+    "published": "Publicerat för {{count}} personer",
+    "shiftCount_one": "{{count}} pass",
+    "shiftCount_other": "{{count}} pass",
+    "hoursScheduled": "{{hours}} timmar schemalagda",
+    "open": "Ledigt",
+    "emptyDay": "Inga pass än",
+    "addShift": "Lägg till pass"
+  },
+  "roles": {
+    "barista": "Barista",
+    "chef": "Kock",
+    "waiter": "Servitör",
+    "manager": "Skiftledare",
+    "kitchen": "Köksbiträde"
+  },
+  "openShifts": {
+    "title_one": "{{count}} ledigt pass behöver bemannas",
+    "title_other": "{{count}} lediga pass behöver bemannas",
+    "offer": "Erbjud personalen",
+    "claim": "Ta passet"
+  },
+  "team": {
+    "title": "Personal",
+    "subtitle": "{{count}} personer på den här enheten",
+    "contract": "{{hours}} h i veckan",
+    "available": "Tillgänglig",
+    "onLeave": "Ledig",
+    "invite": "Bjud in någon"
+  },
+  "activity": {
+    "title": "Senaste händelser",
+    "clockedIn": "{{name}} stämplade in {{time}}",
+    "published": "{{name}} publicerade nästa veckas schema"
+  }
+}
