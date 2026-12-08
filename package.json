@@ -11,6 +11,7 @@
     "type-check": "tsc --noEmit"
   },
   "dependencies": {
+    "@coroid/translate-mode": "https://client.coroid.ai/integrations/translate-mode/1.0.3/translate-mode.tgz",
     "i18next": "^25.0.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",

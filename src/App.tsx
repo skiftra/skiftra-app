@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { lazy, Suspense, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Activity } from './components/Activity';
 import { LabourCost } from './components/LabourCost';
@@ -7,6 +7,13 @@ import { OpenShifts } from './components/OpenShifts';
 import { TeamList } from './components/TeamList';
 import { TimeOff } from './components/TimeOff';
 import { WeekSchedule } from './components/WeekSchedule';
+import { isTranslateModeEnabled } from './translate-mode/config';
+
+// Translation picking is opt-in: the module, the frozen picker package and
+// its styles are a separate chunk that is requested only for
+// `?coroid-translate=1`. The import below is lazy, so declaring it costs an
+// ordinary visitor no JavaScript.
+const TranslateMode = lazy(() => import('./translate-mode/TranslateMode'));
 
 type View = 'schedule' | 'team' | 'timeOff';
 
@@ -38,7 +45,17 @@ export function App() {
             </button>
           ))}
         </nav>
-        <p className="tagline muted small">{t('app.tagline')}</p>
+        {/* Explicit catalogue key: the picker package gives `data-i18n-key`
+            priority over text matching and makes marked text reachable with
+            the keyboard. Strings without it are resolved by their text. */}
+        <p
+          className="tagline muted small"
+          data-i18n-key="app.tagline"
+          data-i18n-catalog="ui"
+          data-i18n-namespace="translation"
+        >
+          {t('app.tagline')}
+        </p>
       </aside>
 
       <main className="main">
@@ -67,6 +84,12 @@ export function App() {
 
         <footer className="footer muted small">© 2026 Skiftra AB · Made with care in Stockholm</footer>
       </main>
+
+      {isTranslateModeEnabled() && (
+        <Suspense fallback={null}>
+          <TranslateMode />
+        </Suspense>
+      )}
     </div>
   );
 }
