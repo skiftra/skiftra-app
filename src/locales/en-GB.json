@@ -1,0 +1,70 @@
+{
+  "app": {
+    "tagline": "Shift planning for restaurants, cafés and shops",
+    "venue": "Café Linnéa · Södermalm",
+    "greeting": "Good morning, {{name}}",
+    "language": "Language"
+  },
+  "nav": {
+    "schedule": "Schedule",
+    "team": "Team",
+    "timeOff": "Time off"
+  },
+  "schedule": {
+    "title": "This week's schedule",
+    "week": "Week {{week}}",
+    "previousWeek": "Previous week",
+    "nextWeek": "Next week",
+    "publish": "Publish schedule",
+    "published": "Published to {{count}} people",
+    "shiftCount_one": "{{count}} shift",
+    "shiftCount_other": "{{count}} shifts",
+    "hoursScheduled": "{{hours}} hours scheduled",
+    "open": "Open",
+    "emptyDay": "No shifts yet",
+    "addShift": "Add shift"
+  },
+  "roles": {
+    "barista": "Barista",
+    "chef": "Chef",
+    "waiter": "Waiter",
+    "manager": "Shift manager",
+    "kitchen": "Kitchen assistant"
+  },
+  "openShifts": {
+    "title_one": "{{count}} open shift needs cover",
+    "title_other": "{{count}} open shifts need cover",
+    "offer": "Offer to the team",
+    "claim": "Take this shift",
+    "offered": "Offered to {{count}} available people",
+    "none": "Every shift is covered. Nice work!"
+  },
+  "team": {
+    "title": "Team",
+    "subtitle": "{{count}} people at this venue",
+    "contract": "{{hours}} h a week",
+    "available": "Available",
+    "onLeave": "On leave",
+    "invite": "Invite someone",
+    "search": "Search by name or role"
+  },
+  "timeOff": {
+    "title": "Time off requests",
+    "pending_one": "{{count}} request waits for you",
+    "pending_other": "{{count}} requests wait for you",
+    "approve": "Approve",
+    "decline": "Decline",
+    "approved": "Approved",
+    "reason": {
+      "vacation": "Vacation",
+      "sick": "Sick leave",
+      "parental": "Parental leave"
+    }
+  },
+  "activity": {
+    "title": "Recent activity",
+    "clockedIn": "{{name}} clocked in at {{time}}",
+    "claimed": "{{name}} took the open {{role}} shift on {{day}}",
+    "published": "{{name}} published next week's schedule"
+  }
+}

@@ -1,0 +1,355 @@
+{
+  "version": 3,
+  "entries": {
+    "activity.claimed": {
+      "sourceHash": "97105db13f37a6059381a392ccd6ffd9a8f0919b4a003b4ba859300c6964f55a",
+      "translationHash": "5745a57aa8f0c77ad25b122c8d6c87b0d1e78f164cfc338a4a81e673e6dd257d",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "activity.clockedIn": {
+      "sourceHash": "6a351074b396f236c6fcd6f37c34aeefa35819d422eafd4a68320ea27d8767b6",
+      "translationHash": "6215a4745133a16eb8aeadb76fbc6d008db1b5573e2a76d5bf9e4beccab31f16",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "activity.published": {
+      "sourceHash": "a085f5404668f51ed2d9a2447f5fe3db64cb8c24169f1bb7e3e66a6d778bfb1d",
+      "translationHash": "67c2bfea2e2ea2b58b15b77bdfadc903f789ecb2249bc83eeac4d7416b08bf17",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "activity.title": {
+      "sourceHash": "6cb44b56336af70b050861cb4617a0d729c872fe8206e1104c26edad0b79cb7a",
+      "translationHash": "9669622d52160c863e9b77c68638019e50ada5ac70f5edb3d199b57397240629",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "app.greeting": {
+      "sourceHash": "d924e3652734a367058985754bc8aba9650637db0f923845403d2d2c5d138f4f",
+      "translationHash": "e27653c8f5f0888051883aeac175389ebe00706c8be5e4e1dc096a89800fb283",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "app.language": {
+      "sourceHash": "a4fe65264ef7dbb38d104b1e81eb3350f3142f3d16f32bdec39b1d9b42c1b8d1",
+      "translationHash": "47e8a6c4470117de67ff705504772479a0fd841ae18944b597ca3c7e4ce10cf0",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "app.tagline": {
+      "sourceHash": "0571ef15b62f8009f4f783706dc638cc5cfb0f8a29fe03a42a8d139e737c44a7",
+      "translationHash": "3cf38fd84ec19e0f56fe8c37bdc1b41a6ed36784baf28af502b3a63d37fa6111",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "app.venue": {
+      "sourceHash": "80a3e9b10c56fc0633ba7a19d58035ffde26ba9c6087eb543e87b8ce29c8374f",
+      "translationHash": "80a3e9b10c56fc0633ba7a19d58035ffde26ba9c6087eb543e87b8ce29c8374f",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "nav.schedule": {
+      "sourceHash": "f4830a1dae2980447c716bd4b5779b7013575ef09f70ef4731457218792487b3",
+      "translationHash": "90c2be0871c269d430cd38d4212c40a744f59e2f4f5bfb70da016040f110c4c9",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "nav.team": {
+      "sourceHash": "5985039f106df054b43c3529139613bf7c2372937539f344c7c5ee47d00a0d63",
+      "translationHash": "ef4c61ee6e878cfe4f0a1248b4b94bc9169f6efdc08cf58a83e3541f8ff0dec9",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "nav.timeOff": {
+      "sourceHash": "21765ef8ff2fd38527d82a74c7fa8f52968ab73940f8eca6932bb6073aed4617",
+      "translationHash": "d7b82f155075f619545987ab78ff08c97127521e36303dfdb160a3db6438b527",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "openShifts.claim": {
+      "sourceHash": "d32f534e1988beddbe2bb35591b0ef3a5bedfc7d7db2aafab7c063e75a7dede4",
+      "translationHash": "485e17799d4072b31a93222b5748cad9c1b7b0e3750a75932f0f888159b086b1",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "openShifts.none": {
+      "sourceHash": "6226954956345890de52709967cbe7f43c04506ac2f580a12b20015d4bf82dd9",
+      "translationHash": "e9af08890d4b3fb877d2a64f4c8cde82858ed9c3a44c6dcc952ab7464b674145",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "openShifts.offer": {
+      "sourceHash": "74fdcf3b633820c9b462798b37bb87a93036e695282a7fa814d39ead7cf72ee9",
+      "translationHash": "c28d420cff60e68829e7b37e6312dcf2dd137cc68dc8993cd73969fe23619fdb",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "openShifts.offered": {
+      "sourceHash": "8d48d33d6b625774ba07c68f5557e596c391ce6834696316f1cae2a968017c74",
+      "translationHash": "24de362d04ced34ca48430c7c8a3a9cdbcfa6d0b2a2f9438b9f485ff5cb5b14d",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "openShifts.title_one": {
+      "sourceHash": "69c727aa6b53c03fc97fe8ee4bb0b94a35a0701f5b85bbdd8192ddb9acb50e42",
+      "translationHash": "257d1c8fa6643ec1b648c8ae58059dd22a42ee3566905556fd8e35b2f9e43138",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "openShifts.title_other": {
+      "sourceHash": "ab6784e4cd1cc4b492b96dbf83ed6c0ddd1b65d887476bb07bdc7ed83a8eefc2",
+      "translationHash": "7de50fce5f2149090545495dcf3943888cb66588e34b7223eea12966220ad78b",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "roles.barista": {
+      "sourceHash": "ba824df2c0a6622daa1bbe294428dce1c55a21f12cc94d31b7445b8f44da56d1",
+      "translationHash": "ba824df2c0a6622daa1bbe294428dce1c55a21f12cc94d31b7445b8f44da56d1",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "roles.chef": {
+      "sourceHash": "a9464b40959db15724a8600cc7d6b663f56a65e953b3db6b076a677a2d305d40",
+      "translationHash": "06ea49b252c6eec3d7f651b20cf98355452dffd8c39b3609b0ad592dad0b53c8",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "roles.kitchen": {
+      "sourceHash": "53ef5beeb93cb33fac40e5cb34d58fcae5acbc17bf87a3f227dcb1a4a2c06188",
+      "translationHash": "1ad1ecc180329e33e738ef07cdc9db28888bc89b83e102ea49fddc13f8f6abc8",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "roles.manager": {
+      "sourceHash": "8a240cf908bdb05b35d0f380c4141e2ad27f8184db4b28024c52bbf66cb522a1",
+      "translationHash": "d7753f1b5cf564cf02c612b6cf0dd9fbb9b65cff6c13ef30e2206412244bd6c2",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "roles.waiter": {
+      "sourceHash": "4097c79366f2f2de3b25678d3bea457ba6913292e96bc456e9e3181d8c19344c",
+      "translationHash": "2e9345f553c6aa95bb6ac4355a935b87a5d75e284f015bdf1d44ba76361e5743",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "schedule.addShift": {
+      "sourceHash": "bfcd93723edb6e2eb6b7d1389dc1876e90872d5fe0413b8f935bd63c2801128d",
+      "translationHash": "2451caafbd85758efff81283b9801e98a66b24105b09d08ee91efe981732e3eb",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "schedule.emptyDay": {
+      "sourceHash": "0da0411cbcc871fecb032542d55818ba1adca8bbde675524d939ca54bcb87293",
+      "translationHash": "49c80cb828a1c268947578cb2c039846101e851b774e05ad9b2727dd8d2f3b51",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "schedule.hoursScheduled": {
+      "sourceHash": "cb85abd70b08084f932b93f8b9e2cd7db2233f6317f24bd549c9543ca6ad4fe8",
+      "translationHash": "ec0ea74bdbc97c7eaeda6b77a1844f8edc349437fd116e36f1d860bdef911e80",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "schedule.nextWeek": {
+      "sourceHash": "21fbde19cfb095cd5dda1546c79bed02c800dff515e58b716f7231aa0ad74f1e",
+      "translationHash": "6f9581289ba9a73b786da85267d60687801740a9f81471cce79be30510e1b2c6",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "schedule.open": {
+      "sourceHash": "ed077f3d8125d60dca1979c7133601bd187d47c73ed9975028f677e49e709942",
+      "translationHash": "366d396e76d302a24ee8d6e09ecb41996a7d020007c796c69f6a58a7250448a3",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "schedule.previousWeek": {
+      "sourceHash": "c0f8bbcd417656cf2e756b55849036ce0948b60a509e9cf10e6589743bb73e61",
+      "translationHash": "3722795a5b11eaae4e9216ddedcb44f5cf2cb239f7fb1170d822861bdfcb9d30",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "schedule.publish": {
+      "sourceHash": "fd48d3939ac4fffac2badf442b38e21274ce5053f64e7c6f581576fef7b695ac",
+      "translationHash": "fd1daf738e9f546e46408ef227cd8622a935e8fdfbcc0a9f53795ec4fefecce1",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "schedule.published": {
+      "sourceHash": "338d6e3ba4610294ced2bfb2dc6e6b889b55911b7de61810e3945a6546e1f462",
+      "translationHash": "0178123a80c234fb26af702c6cc833b328c720f8a0ba2a04ccb0f13e9409655e",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "schedule.shiftCount_one": {
+      "sourceHash": "a93acb02cbaea116f9c3cf90f9584a10c57fa44d63239dc37c129924d17cd3c4",
+      "translationHash": "fdd636e90f37b46b32368b5503c327daa1ceb96e7cebfe1bf55bb199c07242ad",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "schedule.shiftCount_other": {
+      "sourceHash": "cd72097a6f69799d79c73752431a8acbf8d97c03184d53b822c29e79b10fe026",
+      "translationHash": "30e9d1271cc7bdb2707dc9c6e65d0aeba64d858c4d66ac18e0fe3fde8c1ac628",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "schedule.title": {
+      "sourceHash": "095b87d6218269eabd30ad1297bd3f175f56586c6d633e7a463b932bb2062c51",
+      "translationHash": "fb67a09ba5a78a23f55bff88e38c4e9d7273b4ce7a8fc0053b96bb16798c165b",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "schedule.week": {
+      "sourceHash": "12c638b38b40ba0f1467d3515a5cbb25b2e3d806074961e6ad7da11a0170e69e",
+      "translationHash": "6b98f63fef409c13b38f547a5949ce67ca13a4a24dbd754393a307b5993aee94",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "team.available": {
+      "sourceHash": "e674447337e83c1346f6122ed69f35bf5526e2a11842b2f2b788f3fb67d714ca",
+      "translationHash": "c816446539deb3adc8d9e461e742b418c7b0419927a07d1998bae901fe171238",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "team.contract": {
+      "sourceHash": "312e109977b5e268bb977ececabb9dc17918f6ba7d7cd25e339d990c18a583ae",
+      "translationHash": "13d995b722f211f65d236b478eb257a71f66fe3279d90a829afa96840adc3ba6",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "team.invite": {
+      "sourceHash": "9b7639e8de286c000db642d9b2dc5407d334f79ee308d25fc48c93f343d80bed",
+      "translationHash": "171e5bb1f37128e23cd30f4326f57f29c4bce4238e0255db8bf06761f7de32dd",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "team.onLeave": {
+      "sourceHash": "e5cf676470f47c0e05076db004f9b461d61a2198b8805bdffd4755deaa85db6d",
+      "translationHash": "9f34e72cdd7fed03d82ce759edfb81a7d9744f7378751f150be2c77c32daca63",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "team.search": {
+      "sourceHash": "3890418d2f5f66165fb71c90622c1745e256e96fe554e3d3785320f5f2ca374d",
+      "translationHash": "912198672c291f16aca8284d2563198b27873a43729f67fc55f52c0ac1050fcb",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "team.subtitle": {
+      "sourceHash": "12ecbaa3b1ba7fe08b5e7f2cff2f502bf1ad873bb72a87e61f46142abb5dce0a",
+      "translationHash": "c0ff2636d71297950c060c171f7353a2c70744a81d98ca54a2523aaadb69c8dd",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "team.title": {
+      "sourceHash": "5985039f106df054b43c3529139613bf7c2372937539f344c7c5ee47d00a0d63",
+      "translationHash": "ef4c61ee6e878cfe4f0a1248b4b94bc9169f6efdc08cf58a83e3541f8ff0dec9",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "timeOff.approve": {
+      "sourceHash": "6007acbe30b2cd98703e83350ea665c06009fcd51f26dd73b309294235f45f21",
+      "translationHash": "111f9bbf6391f0bdad997f662109d4125e66085fa1b61e665ebb9435e943fc6b",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "timeOff.approved": {
+      "sourceHash": "87b42e40c2a290e01d87b721bf381c3c5e259d1eb0a4660e41fdbf8bc73f7ddd",
+      "translationHash": "89b797a2aae09a26ba162c31954dc5c1b19926a197da1e7be1066e9fe2e8d573",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "timeOff.decline": {
+      "sourceHash": "a2d285b352873457207a34a015267524bb4613c3e8c961c8998da4e08e0d5745",
+      "translationHash": "1c8b6adcccbc76efb5bdaaa2808c813201d12024940a42fdf5721ad52b265c80",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "timeOff.pending_one": {
+      "sourceHash": "1e02b861e99570175b0ba0d2d5dceb62d95eccd616f562cee3fb8eca93458df5",
+      "translationHash": "c4067e15fb90207ab36d1c9fa027e5bc43d2143c969f5cb17b459afc6858f538",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "timeOff.pending_other": {
+      "sourceHash": "c34007b8165d4ea60781408f793896c3dda2b694d4ec86c435337763b8dbdadf",
+      "translationHash": "647e8f8c1d0124dc1d19f70812d3b0e9efeada4541d81a6b1c6c01f40343fd78",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "timeOff.reason.parental": {
+      "sourceHash": "2c1853668f9c028dec88e3f82ae34323c2d9714ee573339037afe86791fc536a",
+      "translationHash": "48b8394c6836e4834bcb83d8c2bbede9fff7024f392c5c444c83d841ff14d748",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "timeOff.reason.sick": {
+      "sourceHash": "f9a63cae42fe6c915c9dfe23dd989f09091e366c846e3ee0511fa7a2579a747b",
+      "translationHash": "26bac5f6ee201eb80c890466bc85687e5bf91cbaf4c05de581a78e54fbbda329",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "timeOff.reason.vacation": {
+      "sourceHash": "92930e0fb3a8f17ab14051cf61246e591b8eaed1af9fb6da93337f6e3a6d3e43",
+      "translationHash": "f2cab64c591db5d631b5bcc8663c460916c86b637ba50ef0b174b4894f87b20b",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    },
+    "timeOff.title": {
+      "sourceHash": "2ee32ef0e9a4f6ff137d6a7cd0ef2103d55dc7572a79780c5cd7d6e9025a0018",
+      "translationHash": "a361bf7654dd813a91cf008d6fba7fac4141d25f8b71196782438426c7ee3b87",
+      "origin": "machine",
+      "model": "tencent/hy-mt2-30b-a3b",
+      "routeModel": "tencent/hy-mt2-30b-a3b"
+    }
+  }
+}

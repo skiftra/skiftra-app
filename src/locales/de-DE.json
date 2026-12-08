@@ -1,0 +1,70 @@
+{
+  "app": {
+    "tagline": "Schichtplanung für Restaurants, Cafés und Läden",
+    "venue": "Café Linnéa · Södermalm",
+    "greeting": "Guten Morgen, {{name}}",
+    "language": "Sprache"
+  },
+  "nav": {
+    "schedule": "Plan",
+    "team": "Team",
+    "timeOff": "Freizeit"
+  },
+  "schedule": {
+    "title": "Der Plan für diese Woche",
+    "week": "Woche {{week}}",
+    "previousWeek": "Vorige Woche",
+    "nextWeek": "Nächste Woche",
+    "publish": "Plan veröffentlichen",
+    "published": "Veröffentlicht für {{count}} Personen",
+    "shiftCount_one": "{{count}} Schicht",
+    "shiftCount_other": "{{count}} Schichten",
+    "hoursScheduled": "{{hours}} Stunden geplant",
+    "open": "Offen",
+    "emptyDay": "Noch keine Schichten",
+    "addShift": "Schicht hinzufügen"
+  },
+  "roles": {
+    "barista": "Barista",
+    "chef": "Koch",
+    "waiter": "Kellner",
+    "manager": "Schichtleitung",
+    "kitchen": "Küchenhilfe"
+  },
+  "openShifts": {
+    "title_one": "{{count}} offene Schicht braucht jemanden",
+    "title_other": "{{count}} offene Schichten brauchen jemanden",
+    "offer": "Dem Team anbieten",
+    "claim": "Diese Schicht übernehmen",
+    "offered": "Angeboten an {{count}} verfügbare Personen",
+    "none": "Alle Schichten sind besetzt. Gut gemacht!"
+  },
+  "team": {
+    "title": "Team",
+    "subtitle": "{{count}} Personen an diesem Standort",
+    "contract": "{{hours}} Std./Woche",
+    "available": "Verfügbar",
+    "onLeave": "Im Urlaub",
+    "invite": "Jemanden einladen",
+    "search": "Nach Name oder Rolle suchen"
+  },
+  "timeOff": {
+    "title": "Freizeitanträge",
+    "pending_one": "{{count}} Antrag wartet auf dich",
+    "pending_other": "{{count}} Anträge warten auf dich",
+    "approve": "Genehmigen",
+    "decline": "Ablehnen",
+    "approved": "Genehmigt",
+    "reason": {
+      "vacation": "Urlaub",
+      "sick": "Krankheit",
+      "parental": "Elternzeit"
+    }
+  },
+  "activity": {
+    "title": "Aktuelle Aktivitäten",
+    "clockedIn": "{{name}} hat sich um {{time}} eingeloggt",
+    "claimed": "{{name}} hat die offene {{role}}-Schicht am {{day}} übernommen",
+    "published": "{{name}} hat den Plan für die nächste Woche veröffentlicht"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "app": {
+    "tagline": "Skifteplanlægning til restauranter, caféer og butikker",
+    "venue": "Café Linnéa · Södermalm",
+    "greeting": "God morgen, {{name}}",
+    "language": "Sprog"
+  },
+  "nav": {
+    "schedule": "Skema",
+    "team": "Hold",
+    "timeOff": "Fridage"
+  },
+  "schedule": {
+    "title": "Denne uges skema",
+    "week": "Uge {{week}}",
+    "previousWeek": "Forrige uge",
+    "nextWeek": "Næste uge",
+    "publish": "Udgiv skemaet",
+    "published": "Udgivet til {{count}} personer",
+    "shiftCount_one": "{{count}} skift",
+    "shiftCount_other": "{{count}} skift",
+    "hoursScheduled": "{{hours}} timer planlagt",
+    "open": "Åbent",
+    "emptyDay": "Ingen skift endnu",
+    "addShift": "Tilføj skift"
+  },
+  "roles": {
+    "barista": "Barista",
+    "chef": "Kok",
+    "waiter": "Servitor",
+    "manager": "Skiftleder",
+    "kitchen": "Køkkenassistent"
+  },
+  "openShifts": {
+    "title_one": "{{count}} åbent skift har brug for dækning",
+    "title_other": "{{count}} åbne skift har brug for dækning",
+    "offer": "Tilbyd det til holdet",
+    "claim": "Tag dette skift",
+    "offered": "Tilbudt til {{count}} tilgængelige personer",
+    "none": "Alle skift er dækket. Godt arbejde!"
+  },
+  "team": {
+    "title": "Hold",
+    "subtitle": "{{count}} personer på denne lokation",
+    "contract": "{{hours}} t/t uge",
+    "available": "Tilgængelig",
+    "onLeave": "På fridag",
+    "invite": "Inviter nogen",
+    "search": "Søg efter navn eller rolle"
+  },
+  "timeOff": {
+    "title": "Anmodninger om fridage",
+    "pending_one": "{{count}} anmodning venter på dig",
+    "pending_other": "{{count}} anmodninger venter på dig",
+    "approve": "Godkend",
+    "decline": "Afslag",
+    "approved": "Godkendt",
+    "reason": {
+      "vacation": "Ferie",
+      "sick": "Sygefravær",
+      "parental": "Forældreorlov"
+    }
+  },
+  "activity": {
+    "title": "Seneste aktivitet",
+    "clockedIn": "{{name}} loggede ind kl. {{time}}",
+    "claimed": "{{name}} tog det åbne {{role}}-skift den {{day}}",
+    "published": "{{name}} udgav næste uges skema"
+  }
+}

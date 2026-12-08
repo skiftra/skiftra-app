@@ -1,0 +1,82 @@
+{
+  "app": {
+    "tagline": "تخطيط الورديات للمطاعم والمقاهي والمتاجر",
+    "venue": "Café Linnéa · سودرمالم",
+    "greeting": "صباح الخير، {{name}}",
+    "language": "اللغة"
+  },
+  "nav": {
+    "schedule": "الجدول",
+    "team": "الفريق",
+    "timeOff": "إجازة"
+  },
+  "schedule": {
+    "title": "جدول هذا الأسبوع",
+    "week": "الأسبوع {{week}}",
+    "previousWeek": "الأسبوع السابق",
+    "nextWeek": "الأسبوع التالي",
+    "publish": "نشر الجدول",
+    "published": "تم النشر لـ {{count}} أشخاص",
+    "shiftCount_zero": "{{count}} ورديات",
+    "shiftCount_one": "{{count}} وردية",
+    "shiftCount_two": "{{count}} ورديات",
+    "shiftCount_few": "{{count}} ورديات",
+    "shiftCount_many": "{{count}} ورديات",
+    "shiftCount_other": "{{count}} ورديات",
+    "hoursScheduled": "{{hours}} ساعة مجدولة",
+    "open": "مفتوحة",
+    "emptyDay": "لا توجد ورديات بعد",
+    "addShift": "إضافة وردية"
+  },
+  "roles": {
+    "barista": "بارستا",
+    "chef": "طاهٍ",
+    "waiter": "نادل",
+    "manager": "مدير الورديات",
+    "kitchen": "مساعد مطبخ"
+  },
+  "openShifts": {
+    "title_zero": "{{count}} ورديات مفتوحة تحتاج من يغطيها",
+    "title_one": "{{count}} وردية مفتوحة تحتاج من يغطيها",
+    "title_two": "{{count}} ورديات مفتوحة تحتاج من يغطيها",
+    "title_few": "{{count}} ورديات مفتوحة تحتاج من يغطيها",
+    "title_many": "{{count}} ورديات مفتوحة تحتاج من يغطيها",
+    "title_other": "{{count}} ورديات مفتوحة تحتاج من يغطيها",
+    "offer": "عرض على الفريق",
+    "claim": "خذ هذه الوردية",
+    "offered": "تم العرض على {{count}} أشخاص متاحين",
+    "none": "كل الورديات مغطاة. شغل رائع!"
+  },
+  "team": {
+    "title": "الفريق",
+    "subtitle": "{{count}} أشخاص في هذا المكان",
+    "contract": "{{hours}} ساعة أسبوعيًا",
+    "available": "متاح",
+    "onLeave": "في إجازة",
+    "invite": "دعوة شخص",
+    "search": "ابحث بالاسم أو الدور"
+  },
+  "timeOff": {
+    "title": "طلبات الإجازة",
+    "pending_zero": "{{count}} طلبات بانتظارك",
+    "pending_one": "{{count}} طلب بانتظارك",
+    "pending_two": "{{count}} طلبات بانتظارك",
+    "pending_few": "{{count}} طلبات بانتظارك",
+    "pending_many": "{{count}} طلبات بانتظارك",
+    "pending_other": "{{count}} طلبات بانتظارك",
+    "approve": "وافق",
+    "decline": "رفض",
+    "approved": "تمت الموافقة",
+    "reason": {
+      "vacation": "إجازة",
+      "sick": "إجازة مرضية",
+      "parental": "إجازة والدية"
+    }
+  },
+  "activity": {
+    "title": "النشاط الأخير",
+    "clockedIn": "{{name}} سجل الدخول عند {{time}}",
+    "claimed": "{{name}} أخذ الوردية المفتوحة {{role}} يوم {{day}}",
+    "published": "{{name}} نشر جدول الأسبوع التالي"
+  }
+}
