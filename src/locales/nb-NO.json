@@ -1,0 +1,70 @@
+{
+  "app": {
+    "tagline": "Vaktplanlegging for restauranter, kaféer og butikker",
+    "venue": "Café Linnéa · Södermalm",
+    "greeting": "God morgen, {{name}}",
+    "language": "Språk"
+  },
+  "nav": {
+    "schedule": "Vaktplan",
+    "team": "Team",
+    "timeOff": "Fri"
+  },
+  "schedule": {
+    "title": "Vaktplanen denne uken",
+    "week": "Uke {{week}}",
+    "previousWeek": "Forrige uke",
+    "nextWeek": "Neste uke",
+    "publish": "Publiser vaktplanen",
+    "published": "Publisert til {{count}} personer",
+    "shiftCount_one": "{{count}} vakt",
+    "shiftCount_other": "{{count}} vakter",
+    "hoursScheduled": "{{hours}} timer planlagt",
+    "open": "Åpen",
+    "emptyDay": "Ingen vakter ennå",
+    "addShift": "Legg til vakt"
+  },
+  "roles": {
+    "barista": "Barista",
+    "chef": "Kokk",
+    "waiter": "Servitør",
+    "manager": "Vaktleder",
+    "kitchen": "Kjøkkenassistent"
+  },
+  "openShifts": {
+    "title_one": "{{count}} åpen vakt trenger dekning",
+    "title_other": "{{count}} åpne vakter trenger dekning",
+    "offer": "Tilbyd til teamet",
+    "claim": "Ta denne vakten",
+    "offered": "Tilbudt til {{count}} tilgjengelige personer",
+    "none": "Alle vakter er dekket. Flott jobbet!"
+  },
+  "team": {
+    "title": "Team",
+    "subtitle": "{{count}} personer på dette stedet",
+    "contract": "{{hours}} t/time",
+    "available": "Tilgjengelig",
+    "onLeave": "På permisjon",
+    "invite": "Inviter noen",
+    "search": "Søk etter navn eller rolle"
+  },
+  "timeOff": {
+    "title": "Søknader om fri",
+    "pending_one": "{{count}} søknad venter på deg",
+    "pending_other": "{{count}} søknader venter på deg",
+    "approve": "Godkjenn",
+    "decline": "Avslå",
+    "approved": "Godkjent",
+    "reason": {
+      "vacation": "Ferie",
+      "sick": "Sykefravær",
+      "parental": "Foreldrepermisjon"
+    }
+  },
+  "activity": {
+    "title": "Nylig aktivitet",
+    "clockedIn": "{{name}} logget inn kl. {{time}}",
+    "claimed": "{{name}} tok den åpne {{role}}-vakten {{day}}",
+    "published": "{{name}} publiserte vaktplanen for neste uke"
+  }
+}

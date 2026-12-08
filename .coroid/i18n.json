@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "cli": {
+    "version": "1.22.2",
+    "sha256": "e567ede76accf718b8ad6d2e49bcf0f9e16fb99170dfc8df55dd71b898b3fe41"
+  },
+  "sourceLocale": "en",
+  "targetLocales": [
+    "sv",
+    "da-DK",
+    "nb-NO",
+    "fi-FI",
+    "de-DE",
+    "ar-SA"
+  ],
+  "catalogs": [
+    {
+      "id": "ui",
+      "format": "i18next-json",
+      "source": "src/locales/{locale}.json",
+      "keyStyle": "nested"
+    }
+  ],
+  "derivedLocales": [
+    {
+      "locale": "en-GB",
+      "from": "en",
+      "rules": "en-gb-spelling"
+    }
+  ],
+  "localeInstructions": {
+    "de-DE": "Address the reader informally (du)."
+  },
+  "protectedTerms": [
+    "Skiftra",
+    "Café Linnéa"
+  ],
+  "context": "Skiftra is a shift planning app for restaurants, cafés and shops. Shift managers build and publish the weekly schedule, cover open shifts and approve time off; staff see their shifts and swap them on their phones. Keep the wording short, friendly and practical, the way people talk in a busy kitchen or café.",
+  "suggestions": {
+    "app": "project-bacc7941-be43-443a-a776-66ee2450d578"
+  },
+  "world": {
+    "formatter": "i18next formatting (Intl-based format options)"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "app": {
+    "tagline": "Vuorosuunnittelu ravintoloille, kahviloille ja liikkeille",
+    "venue": "Café Linnéa · Södermalm",
+    "greeting": "Hyvää huomenta, {{name}}",
+    "language": "Kieli"
+  },
+  "nav": {
+    "schedule": "Aikataulu",
+    "team": "Tiimi",
+    "timeOff": "Vapaat"
+  },
+  "schedule": {
+    "title": "Tämän viikon aikataulu",
+    "week": "Viikko {{week}}",
+    "previousWeek": "Edellinen viikko",
+    "nextWeek": "Seuraava viikko",
+    "publish": "Julkaise aikataulu",
+    "published": "Julkaistu {{count}} henkilölle",
+    "shiftCount_one": "{{count}} vuoro",
+    "shiftCount_other": "{{count}} vuoroa",
+    "hoursScheduled": "{{hours}} tuntia suunniteltuna",
+    "open": "Avoinna",
+    "emptyDay": "Ei vielä vuoroja",
+    "addShift": "Lisää vuoro"
+  },
+  "roles": {
+    "barista": "Barista",
+    "chef": "Keittiömestari",
+    "waiter": "Tarjoilija",
+    "manager": "Vuorovastaava",
+    "kitchen": "Keittiöapulainen"
+  },
+  "openShifts": {
+    "title_one": "{{count}} avoin vuoro tarvitsee korvaajan",
+    "title_other": "{{count}} avointa vuoroa tarvitsee korvaajaa",
+    "offer": "Tarjota tiimille",
+    "claim": "Ota tämä vuoro",
+    "offered": "Tarjottu {{count}} saatavilla olevalle henkilölle",
+    "none": "Kaikki vuorot on katettu. Hyvää työtä!"
+  },
+  "team": {
+    "title": "Tiimi",
+    "subtitle": "{{count}} henkilöä tässä toimipisteessä",
+    "contract": "{{hours}} h viikossa",
+    "available": "Saatavilla",
+    "onLeave": "Vapaalla",
+    "invite": "Kutsu joku",
+    "search": "Etsi nimellä tai roolilla"
+  },
+  "timeOff": {
+    "title": "Vapaapyynnöt",
+    "pending_one": "{{count}} pyyntö odottaa sinua",
+    "pending_other": "{{count}} pyyntöä odottavat sinua",
+    "approve": "Hyväksy",
+    "decline": "Hylkää",
+    "approved": "Hyväksytty",
+    "reason": {
+      "vacation": "Loma",
+      "sick": "Sairasloma",
+      "parental": "Vanhempainloma"
+    }
+  },
+  "activity": {
+    "title": "Tuorein toiminta",
+    "clockedIn": "{{name}} kirjautui sisään klo {{time}}",
+    "claimed": "{{name}} otti avoimen {{role}}-vuoron {{day}}",
+    "published": "{{name}} julkaisi seuraavan viikon aikataulun"
+  }
+}

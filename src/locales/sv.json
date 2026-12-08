@@ -35,7 +35,9 @@
     "title_one": "{{count}} ledigt pass behöver bemannas",
     "title_other": "{{count}} lediga pass behöver bemannas",
     "offer": "Erbjud personalen",
-    "claim": "Ta passet"
+    "claim": "Ta passet",
+    "offered": "Erbjuds till {{count}} personer som är tillgängliga",
+    "none": "Alla pass är täckta. Bra jobbat!"
   },
   "team": {
     "title": "Personal",
@@ -43,11 +45,26 @@
     "contract": "{{hours}} h i veckan",
     "available": "Tillgänglig",
     "onLeave": "Ledig",
-    "invite": "Bjud in någon"
+    "invite": "Bjud in någon",
+    "search": "Sök efter namn eller roll"
   },
   "activity": {
     "title": "Senaste händelser",
     "clockedIn": "{{name}} stämplade in {{time}}",
+    "claimed": "{{name}} tog det lediga {{role}}-passet den {{day}}",
     "published": "{{name}} publicerade nästa veckas schema"
+  },
+  "timeOff": {
+    "title": "Ansökningar om ledighet",
+    "pending_one": "{{count}} ansökan väntar på dig",
+    "pending_other": "{{count}} ansökningar väntar på dig",
+    "approve": "Godkänn",
+    "decline": "Avslå",
+    "approved": "Godkänd",
+    "reason": {
+      "vacation": "Semester",
+      "sick": "Sjukledighet",
+      "parental": "Föräldraledighet"
+    }
   }
 }
